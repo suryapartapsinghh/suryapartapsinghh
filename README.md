@@ -49,15 +49,15 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <a href="https://github.com/surya6032">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=surya6032&theme=radical" alt="Surya's Profile Summary Card">
+  <a href="https://github.com/suryapartapsinghh">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=suryapartapsinghh&theme=radical" alt="Surya's Profile Summary Card">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/surya6032">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=surya6032&theme=radical" alt="Repositories Per Language">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=surya6032&theme=radical" alt="Most Used Languages by Commit">
+  <a href="https://github.com/suryapartapsinghh">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=suryapartapsinghh&theme=radical" alt="Repositories Per Language">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=suryapartapsinghh&theme=radical" alt="Most Used Languages by Commit">
   </a>
 </p>
 
